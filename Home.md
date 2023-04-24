@@ -4,5 +4,3 @@
 1. Realtime Database vs Cloud Firestore
 2. WorkManager vs Foreground Service vs geofencingapi
 3. Google API vs Naver API vs Kakao API 
-
-##  :bug: 버그 극복기
